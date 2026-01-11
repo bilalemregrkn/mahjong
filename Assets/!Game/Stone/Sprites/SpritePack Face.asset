@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7992efd4cdd44d6e864b5c6690e5f61f, type: 3}
+  m_Name: SpritePack Face
+  m_EditorClassIdentifier: Assembly-CSharp::MyStone.SpritePack
+  sprites:
+  - {fileID: -1121820703, guid: f21350c1a91904561a4ad954684000cb, type: 3}
+  - {fileID: -1929906923, guid: f21350c1a91904561a4ad954684000cb, type: 3}
+  - {fileID: 1130283099, guid: f21350c1a91904561a4ad954684000cb, type: 3}
+  - {fileID: -1233372473, guid: f21350c1a91904561a4ad954684000cb, type: 3}
+  - {fileID: 12551232, guid: f21350c1a91904561a4ad954684000cb, type: 3}
+  - {fileID: -1808124482, guid: f21350c1a91904561a4ad954684000cb, type: 3}
+  - {fileID: 1699590168, guid: f21350c1a91904561a4ad954684000cb, type: 3}
+  - {fileID: -863800832, guid: f21350c1a91904561a4ad954684000cb, type: 3}
+  - {fileID: -1055709865, guid: f21350c1a91904561a4ad954684000cb, type: 3}
+  - {fileID: 1623672173, guid: f21350c1a91904561a4ad954684000cb, type: 3}
+  - {fileID: -1141548712, guid: f21350c1a91904561a4ad954684000cb, type: 3}
+  - {fileID: -900004565, guid: f21350c1a91904561a4ad954684000cb, type: 3}
